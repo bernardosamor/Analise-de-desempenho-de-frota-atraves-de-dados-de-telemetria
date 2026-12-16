@@ -47,7 +47,7 @@ Premissas: 22 dias úteis por mês, 8 horas por dia, 30% do tempo em aceleraçã
 | Veículos na base | 384 | 
 | Veículos avaliados  | 299 | 
 | Veículos críticos | 30 | 
-| Eficiência média: demais vs críticos | 4,01 vs 2,01 (~1,9x) | 
+| Eficiência média: demais vs críticos | 4,01 vs 2,06 (~1,9x) | 
 | Consumo dos críticos vs demais | +45,7% | 
 | Parcela do consumo em excesso nos críticos | 35% | 
 | Economia anual projetada (critério de consumo) | R$ 233.773,34 | 
@@ -60,7 +60,7 @@ Premissas: 22 dias úteis por mês, 8 horas por dia, 30% do tempo em aceleraçã
 - **Bibliotecas:** Pandas (Tratamento e Agregação) e NumPy (Estatística).
 - **Processos:** 1. **Data Cleaning:** Tratamento de sensores de telemetria e normalização.
     2. **Feature Engineering:** Criação de métricas de eficiência (Km/L vs Taxa de Ar).
-    3. **Análise de Correlação:** Validação de que a admissão de ar é o fator crítico para o alto consumo.
+    3. **Comparação de Eficiência e Consumo (Críticos vs. Demais):** Comparação entre o ganho de velocidade e o fluxo de ar admitido (MAF) para identificar veículos com menor eficiência de aceleração e maior consumo estimado, sem assumir causalidade direta sem inspeção.
     4. **Cálculo de ROI:** Projeção financeira baseada na manutenção da frota crítica.
 
 --- 
