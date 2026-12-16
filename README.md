@@ -25,7 +25,7 @@ Se os 30 veículos críticos passassem a operar como os demais:
 
 | Critério | Economia anual | Economia mensal |  
 | :--- | :---: | :---: |
-| Consumo: diferença de consumo estima entre veículos saudáveis e críticos (+45,7%) | R$ 234.773,34 | R$ 19.481,11 |
+| Consumo: diferença de consumo estima entre veículos saudáveis e críticos (+45,7%) | R$ 233.773,34 | R$ 19.481,11 |
 | Eficiência (teto do cenário): usando a razão de eficiência média entre veículo saudáveis e críticos (1,9x) | R$ 362.353,97 | R$ 30.196,16 |
 
 O critério de consumo é o principal porque está diretamente ligado ao combustível. O critério de eficiência é o limite superior do cenário.
@@ -50,7 +50,7 @@ Premissas: 22 dias úteis por mês, 8 horas por dia, 30% do tempo em aceleraçã
 | Eficiência média: demais vs críticos | 4,01 vs 2,01 (~1,9x) | 
 | Consumo dos críticos vs demais | +45,7% | 
 | Parcela do consumo em excesso nos críticos | 35% | 
-| Economia anual projetada (critério de consumo) | R$ 234.773,34 | 
+| Economia anual projetada (critério de consumo) | R$ 233.773,34 | 
 | Economia anual projetada (critério de eficiência, teto) | R$ 362.353,97 | 
 
 ---
